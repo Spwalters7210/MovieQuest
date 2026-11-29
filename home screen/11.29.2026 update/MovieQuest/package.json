@@ -1,0 +1,8 @@
+{
+  "name": "moviequest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test islands/mystery/tests/*.test.mjs islands/comedy/tests/*.test.mjs islands/horror/tests/*.test.mjs islands/scifi/tests/*.test.mjs"
+  }
+}
